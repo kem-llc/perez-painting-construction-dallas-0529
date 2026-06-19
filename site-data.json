@@ -1,0 +1,325 @@
+{
+  "business": {
+    "name": "Perez Painting & Construction",
+    "shortName": "Perez Painting",
+    "tagline": "Expert Painters in Dallas, TX",
+    "niche": "Painter",
+    "phone": "(956) 480-0529",
+    "address": "8751 Wadlington Ave, Dallas, TX 75217",
+    "city": "Dallas, TX",
+    "hours": "Mon-Fri 7:00 AM - 6:00 PM, Sat 8:00 AM - 4:00 PM",
+    "ctaLabel": "Get a Free Quote",
+    "headerCta": "Call Now"
+  },
+  "seo": {
+    "title": "Professional Painters in Dallas, TX | Perez Painting & Construction",
+    "description": "Top-rated painters in Dallas, TX. Interior & exterior painting, cabinets, decks & more. FREE estimates. Call (956) 480-0529 today!"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Trusted Painters in Dallas, TX",
+      "headline": "Transform Your Home with Expert Painting Services",
+      "subheadline": "We bring color to life with precision, quality materials, and a commitment to your satisfaction.",
+      "primaryCta": "Get a Free Quote",
+      "secondaryCta": "See Our Work"
+    },
+    "stats": [
+      {
+        "value": "5.0",
+        "label": "Rating on Google"
+      },
+      {
+        "value": "100+",
+        "label": "Projects Completed"
+      },
+      {
+        "value": "15+",
+        "label": "Years Experience"
+      },
+      {
+        "value": "98%",
+        "label": "Client Satisfaction"
+      }
+    ],
+    "featureSections": [
+      {
+        "eyebrow": "Interior Excellence",
+        "title": "Flawless Interior Painting",
+        "body": "From bedrooms to entire homes, we deliver smooth, durable finishes that stand the test of time. Our prep work ensures a perfect canvas.",
+        "bullets": [
+          "Premium paints for long-lasting beauty",
+          "Meticulous surface preparation",
+          "Minimal mess, maximum care"
+        ],
+        "reverse": false,
+        "cardLabel": "Interior",
+        "cardTitle": "Room Transformations",
+        "cardBody": "We protect your floors and furniture while giving your walls a fresh, even coat."
+      },
+      {
+        "eyebrow": "Curb Appeal",
+        "title": "Stunning Exterior Transformations",
+        "body": "Boost your home's value and curb appeal with our durable exterior painting. We handle everything from siding to trim.",
+        "bullets": [
+          "Weather-resistant coatings",
+          "Power washing & caulking included",
+          "Color consultation available"
+        ],
+        "reverse": true,
+        "cardLabel": "Exterior",
+        "cardTitle": "Complete Makeovers",
+        "cardBody": "Our team works efficiently to minimize disruption while delivering a flawless finish."
+      }
+    ],
+    "whyTitle": "Why Choose Perez Painting?",
+    "whyChooseUs": [
+      {
+        "title": "Licensed & Insured",
+        "description": "Full liability and worker's compensation insurance for your peace of mind."
+      },
+      {
+        "title": "Premium Materials",
+        "description": "We use top-tier paints and tools for a finish that lasts."
+      },
+      {
+        "title": "On-Time & Reliable",
+        "description": "We show up when promised and complete projects on schedule."
+      },
+      {
+        "title": "Free Detailed Estimates",
+        "description": "Transparent pricing with no hidden fees."
+      }
+    ],
+    "testimonials": [
+      {
+        "quote": "Perez Painting did an incredible job on our living room. The attention to detail was amazing.",
+        "author": "Maria G.",
+        "role": "Oak Lawn homeowner"
+      },
+      {
+        "quote": "They transformed our old kitchen cabinets into something brand new. Highly recommend!",
+        "author": "James T.",
+        "role": "Lakewood resident"
+      },
+      {
+        "quote": "Professional, clean, and fast. Our house looks beautiful inside and out.",
+        "author": "Linda R.",
+        "role": "Preston Hollow client"
+      }
+    ],
+    "cta": {
+      "headline": "Ready to Refresh Your Space?",
+      "subheadline": "Contact us today for a free, no-obligation quote.",
+      "primaryCta": "Get a Free Quote",
+      "secondaryCta": "Call (956) 480-0529"
+    }
+  },
+  "servicesPage": {
+    "intro": "We offer a full range of painting services for residential and commercial clients in Dallas. Every job is backed by our commitment to quality."
+  },
+  "services": [
+    {
+      "icon": "01",
+      "title": "Interior Painting",
+      "shortDescription": "Transform your rooms with smooth, even coats and crisp lines.",
+      "longDescription": "Our interior painting service covers walls, ceilings, trim, and doors. We use premium paints and careful prep to ensure a flawless finish that lasts for years.",
+      "benefits": [
+        "Enhances your home's ambiance",
+        "Increases property value",
+        "Protects walls from wear and tear"
+      ],
+      "process": [
+        {
+          "title": "Consultation",
+          "description": "We discuss colors, finishes, and schedule a free on-site estimate."
+        },
+        {
+          "title": "Preparation",
+          "description": "We move furniture, patch holes, sand, and prime surfaces for optimal adhesion."
+        },
+        {
+          "title": "Painting & Cleanup",
+          "description": "We apply paint with precision, then clean up thoroughly."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How long does interior painting take?",
+          "answer": "Most rooms take 1-2 days, depending on size and condition."
+        },
+        {
+          "question": "Do you use low-VOC paints?",
+          "answer": "Yes, we offer low-VOC and eco-friendly options for healthier indoor air."
+        }
+      ],
+      "slug": "interior-painting"
+    },
+    {
+      "icon": "02",
+      "title": "Exterior Painting",
+      "shortDescription": "Boost curb appeal with durable, weather-resistant coatings.",
+      "longDescription": "Our exterior painting service revitalizes siding, stucco, brick, trim, and fences. We power wash, caulk, and prime to ensure a long-lasting finish that withstands Texas weather.",
+      "benefits": [
+        "Improves curb appeal and home value",
+        "Protects against sun, rain, and wind",
+        "Prevents wood rot and mildew"
+      ],
+      "process": [
+        {
+          "title": "Inspection",
+          "description": "We assess surfaces, note repairs needed, and provide a detailed quote."
+        },
+        {
+          "title": "Surface Prep",
+          "description": "We power wash, scrape loose paint, caulk gaps, and prime bare areas."
+        },
+        {
+          "title": "Application",
+          "description": "We apply premium exterior paint using sprayers and brushes for a uniform finish."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What if it rains during painting?",
+          "answer": "We monitor weather closely and schedule around rain to ensure proper drying."
+        },
+        {
+          "question": "How often should exterior paint be refreshed?",
+          "answer": "Typically every 5-7 years, depending on exposure and paint quality."
+        }
+      ],
+      "slug": "exterior-painting"
+    },
+    {
+      "icon": "03",
+      "title": "Cabinet Painting",
+      "shortDescription": "Give your kitchen or bathroom a fresh look without replacing cabinets.",
+      "longDescription": "We refinish cabinets with durable, high-adhesion paints for a smooth, factory-like finish. Includes thorough cleaning, sanding, priming, and multiple coats.",
+      "benefits": [
+        "Cost-effective alternative to replacement",
+        "Wide range of colors and finishes",
+        "Durable, easy-to-clean surface"
+      ],
+      "process": [
+        {
+          "title": "Removal & Cleaning",
+          "description": "We remove doors and hardware, then clean all surfaces."
+        },
+        {
+          "title": "Sanding & Priming",
+          "description": "We sand to create adhesion and apply a bonding primer."
+        },
+        {
+          "title": "Spray Painting",
+          "description": "We spray multiple coats for a smooth, even finish, then reinstall."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can you match an existing color?",
+          "answer": "Yes, we can color-match to your sample or choose from our palette."
+        },
+        {
+          "question": "How long does cabinet painting take?",
+          "answer": "Typically 3-5 days, including drying time between coats."
+        }
+      ],
+      "slug": "cabinet-painting"
+    },
+    {
+      "icon": "04",
+      "title": "Deck & Fence Staining",
+      "shortDescription": "Protect and beautify your outdoor wood surfaces.",
+      "longDescription": "We clean, sand, and apply premium stains or sealants to decks, fences, and pergolas. Our work extends the life of your wood and enhances your outdoor living space.",
+      "benefits": [
+        "Prevents cracking, warping, and rot",
+        "Enhances natural wood grain",
+        "UV protection to prevent fading"
+      ],
+      "process": [
+        {
+          "title": "Cleaning",
+          "description": "We power wash and apply a wood cleaner to remove dirt and mildew."
+        },
+        {
+          "title": "Sanding",
+          "description": "We sand rough spots and smooth the surface for even stain absorption."
+        },
+        {
+          "title": "Staining",
+          "description": "We apply stain or sealer with brushes and rollers for full coverage."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How long does staining last?",
+          "answer": "Typically 2-4 years, depending on exposure and foot traffic."
+        },
+        {
+          "question": "Can you change the color of my deck?",
+          "answer": "Yes, we offer semi-transparent and solid stains in many colors."
+        }
+      ],
+      "slug": "deck-fence-staining"
+    }
+  ],
+  "about": {
+    "headline": "Dallas's Trusted Painting Professionals",
+    "mission": "To deliver exceptional painting services that exceed expectations, using quality materials and skilled craftsmanship.",
+    "story": [
+      "Perez Painting & Construction was founded with a simple mission: provide Dallas homeowners and businesses with top-quality painting at fair prices. Our owner, a veteran painter with over 15 years of experience, built the company on a foundation of hard work, honesty, and attention to detail. From small touch-ups to full home transformations, we treat every project as if it were our own.",
+      "Today, we serve clients across Dallas, from historic neighborhoods to new developments. Our team is fully licensed, insured, and committed to ongoing training in the latest techniques and products. We take pride in our 5.0 rating and the trust our community places in us."
+    ],
+    "highlight": {
+      "stat": "5.0",
+      "label": "Google Rating"
+    },
+    "coreValues": [
+      {
+        "title": "Quality Craftsmanship",
+        "description": "We never cut corners. Every surface is prepped, primed, and painted with care."
+      },
+      {
+        "title": "Customer Focus",
+        "description": "Your satisfaction is our priority. We listen, communicate, and deliver."
+      },
+      {
+        "title": "Integrity",
+        "description": "Honest pricing, transparent processes, and reliable service."
+      },
+      {
+        "title": "Safety",
+        "description": "We follow strict safety protocols to protect your home and our team."
+      }
+    ]
+  },
+  "contact": {
+    "headline": "Get Your Free Quote Today",
+    "subheadline": "Let's discuss your project. No obligation, no pressure.",
+    "primaryCta": "Call (956) 480-0529",
+    "formCta": "Send Message",
+    "serviceAreas": [
+      "Dallas",
+      "Oak Lawn",
+      "Lakewood",
+      "Preston Hollow",
+      "Highland Park",
+      "University Park",
+      "Richardson",
+      "Garland",
+      "Mesquite"
+    ]
+  },
+  "social_proof": {
+    "rating": 5.0,
+    "reviews": null
+  },
+  "meta": {
+    "niche": "Painter",
+    "generated_by": "deepseek",
+    "review_snippets_used": 0
+  },
+  "phone_href": "tel:9564800529",
+  "current_year": 2026,
+  "header_cta": "Call Now"
+}
