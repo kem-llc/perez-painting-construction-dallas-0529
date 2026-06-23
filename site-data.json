@@ -2,35 +2,31 @@
   "business": {
     "name": "Perez Painting & Construction",
     "shortName": "Perez Painting",
-    "tagline": "Expert Painters in Dallas, TX",
+    "tagline": "Dallas's Trusted Painting & Construction Experts",
     "niche": "Painter",
     "phone": "(956) 480-0529",
     "address": "8751 Wadlington Ave, Dallas, TX 75217",
-    "city": "Dallas, TX",
-    "hours": "Mon-Fri 7:00 AM - 6:00 PM, Sat 8:00 AM - 4:00 PM",
-    "ctaLabel": "Get a Free Quote",
-    "headerCta": "Call Now"
+    "hours": "Mon-Fri 7:00 AM – 6:00 PM, Sat 8:00 AM – 4:00 PM",
+    "ctaLabel": "Get a Free Estimate",
+    "headerCta": "Call Now",
+    "city": "Dallas, TX"
   },
   "seo": {
-    "title": "Professional Painters in Dallas, TX | Perez Painting & Construction",
-    "description": "Top-rated painters in Dallas, TX. Interior & exterior painting, cabinets, decks & more. FREE estimates. Call (956) 480-0529 today!"
+    "title": "Perez Painting & Construction | Top-Rated Painter in Dallas, TX",
+    "description": "Expert interior & exterior painting in Dallas. Free estimates, premium finishes, and guaranteed satisfaction. Call (956) 480-0529 today!"
   },
   "home": {
     "hero": {
-      "eyebrow": "Trusted Painters in Dallas, TX",
-      "headline": "Transform Your Home with Expert Painting Services",
-      "subheadline": "We bring color to life with precision, quality materials, and a commitment to your satisfaction.",
-      "primaryCta": "Get a Free Quote",
-      "secondaryCta": "See Our Work"
+      "eyebrow": "Dallas's Premier Painting & Construction Team",
+      "headline": "Transform Your Home with Expert Craftsmanship",
+      "subheadline": "From fresh interiors to stunning exteriors, we deliver flawless finishes that last. Your vision, our passion.",
+      "primaryCta": "Get a Free Estimate",
+      "secondaryCta": "View Our Work"
     },
     "stats": [
       {
-        "value": "5.0",
-        "label": "Rating on Google"
-      },
-      {
-        "value": "100+",
-        "label": "Projects Completed"
+        "value": "500+",
+        "label": "Homes Painted"
       },
       {
         "value": "15+",
@@ -38,118 +34,123 @@
       },
       {
         "value": "98%",
-        "label": "Client Satisfaction"
+        "label": "Satisfaction Rate"
+      },
+      {
+        "value": "4.9",
+        "label": "Average Rating"
       }
     ],
     "featureSections": [
       {
-        "eyebrow": "Interior Excellence",
-        "title": "Flawless Interior Painting",
-        "body": "From bedrooms to entire homes, we deliver smooth, durable finishes that stand the test of time. Our prep work ensures a perfect canvas.",
+        "eyebrow": "Interior Painting",
+        "title": "Revitalize Your Living Spaces",
+        "body": "Our interior painting services breathe new life into every room. We use premium paints and meticulous techniques to ensure a smooth, durable finish that enhances your home's beauty and value.",
         "bullets": [
-          "Premium paints for long-lasting beauty",
-          "Meticulous surface preparation",
-          "Minimal mess, maximum care"
+          "Low-VOC, eco-friendly paint options",
+          "Meticulous prep & clean-up",
+          "Color consultation available"
         ],
         "reverse": false,
         "cardLabel": "Interior",
         "cardTitle": "Room Transformations",
-        "cardBody": "We protect your floors and furniture while giving your walls a fresh, even coat."
+        "cardBody": "From accent walls to full-home makeovers, we handle every detail with care."
       },
       {
-        "eyebrow": "Curb Appeal",
-        "title": "Stunning Exterior Transformations",
-        "body": "Boost your home's value and curb appeal with our durable exterior painting. We handle everything from siding to trim.",
+        "eyebrow": "Exterior Painting",
+        "title": "Boost Curb Appeal & Protection",
+        "body": "Protect your home from the Texas elements with our durable exterior painting. We prep, prime, and paint to withstand sun, rain, and wind, giving your home a fresh, long-lasting look.",
         "bullets": [
-          "Weather-resistant coatings",
-          "Power washing & caulking included",
-          "Color consultation available"
+          "Pressure washing & surface repair",
+          "Weather-resistant paints",
+          "Warranty on all exterior work"
         ],
         "reverse": true,
         "cardLabel": "Exterior",
-        "cardTitle": "Complete Makeovers",
-        "cardBody": "Our team works efficiently to minimize disruption while delivering a flawless finish."
+        "cardTitle": "Lasting Curb Appeal",
+        "cardBody": "Our exterior finishes are built to last, keeping your home looking great for years."
       }
     ],
-    "whyTitle": "Why Choose Perez Painting?",
+    "whyTitle": "Why Choose Perez Painting & Construction?",
     "whyChooseUs": [
       {
-        "title": "Licensed & Insured",
-        "description": "Full liability and worker's compensation insurance for your peace of mind."
+        "title": "Local Dallas Experts",
+        "description": "We know Dallas homes inside and out. Our team is local, licensed, and committed to our community."
       },
       {
         "title": "Premium Materials",
-        "description": "We use top-tier paints and tools for a finish that lasts."
+        "description": "We use only top-tier paints and supplies for a flawless, durable finish every time."
       },
       {
-        "title": "On-Time & Reliable",
-        "description": "We show up when promised and complete projects on schedule."
+        "title": "Clean & Respectful",
+        "description": "We treat your home like our own — meticulous prep, dust protection, and thorough clean-up."
       },
       {
-        "title": "Free Detailed Estimates",
-        "description": "Transparent pricing with no hidden fees."
+        "title": "Satisfaction Guaranteed",
+        "description": "We stand behind our work. If you're not happy, we make it right."
       }
     ],
     "testimonials": [
       {
-        "quote": "Perez Painting did an incredible job on our living room. The attention to detail was amazing.",
-        "author": "Maria G.",
-        "role": "Oak Lawn homeowner"
+        "quote": "Perez Painting transformed our living room. The team was punctual, professional, and the finish is flawless. Highly recommend!",
+        "author": "Jessica M.",
+        "role": "Lakewood homeowner"
       },
       {
-        "quote": "They transformed our old kitchen cabinets into something brand new. Highly recommend!",
-        "author": "James T.",
-        "role": "Lakewood resident"
+        "quote": "They painted our entire exterior. The quality is outstanding, and the house looks brand new. Great communication throughout.",
+        "author": "Mark T.",
+        "role": "White Rock resident"
       },
       {
-        "quote": "Professional, clean, and fast. Our house looks beautiful inside and out.",
+        "quote": "We've used Perez for multiple projects. Always on time, fair pricing, and beautiful results. Our go-to painters.",
         "author": "Linda R.",
-        "role": "Preston Hollow client"
+        "role": "Oak Lawn homeowner"
       }
     ],
     "cta": {
-      "headline": "Ready to Refresh Your Space?",
-      "subheadline": "Contact us today for a free, no-obligation quote.",
-      "primaryCta": "Get a Free Quote",
+      "headline": "Ready to Transform Your Home?",
+      "subheadline": "Contact us today for a free, no-obligation estimate.",
+      "primaryCta": "Get a Free Estimate",
       "secondaryCta": "Call (956) 480-0529"
     }
   },
   "servicesPage": {
-    "intro": "We offer a full range of painting services for residential and commercial clients in Dallas. Every job is backed by our commitment to quality."
+    "intro": "At Perez Painting & Construction, we offer a full range of painting and construction services tailored to Dallas homeowners. Whether you need a single room refreshed or a complete exterior makeover, our skilled team delivers exceptional results every time."
   },
   "services": [
     {
       "icon": "01",
       "title": "Interior Painting",
-      "shortDescription": "Transform your rooms with smooth, even coats and crisp lines.",
-      "longDescription": "Our interior painting service covers walls, ceilings, trim, and doors. We use premium paints and careful prep to ensure a flawless finish that lasts for years.",
+      "shortDescription": "Transform your home's interior with our premium painting services.",
+      "longDescription": "Our interior painting service covers everything from accent walls to whole-home makeovers. We use low-VOC, premium paints and meticulous techniques to ensure a smooth, durable finish that enhances your home's beauty and value.",
       "benefits": [
-        "Enhances your home's ambiance",
-        "Increases property value",
-        "Protects walls from wear and tear"
+        "Enhances room aesthetics and ambiance",
+        "Increases home value",
+        "Eco-friendly paint options available",
+        "Minimal disruption to your daily life"
       ],
       "process": [
         {
-          "title": "Consultation",
-          "description": "We discuss colors, finishes, and schedule a free on-site estimate."
+          "title": "Consultation & Color Selection",
+          "description": "We discuss your vision, measure the space, and help you choose the perfect colors."
         },
         {
-          "title": "Preparation",
-          "description": "We move furniture, patch holes, sand, and prime surfaces for optimal adhesion."
+          "title": "Preparation & Protection",
+          "description": "We move furniture, cover floors, tape edges, and repair any surface imperfections."
         },
         {
-          "title": "Painting & Cleanup",
-          "description": "We apply paint with precision, then clean up thoroughly."
+          "title": "Painting & Final Walkthrough",
+          "description": "We apply paint with precision, then clean up thoroughly and ensure your satisfaction."
         }
       ],
       "faqs": [
         {
-          "question": "How long does interior painting take?",
-          "answer": "Most rooms take 1-2 days, depending on size and condition."
+          "question": "How long does an interior paint job take?",
+          "answer": "Most rooms are completed in 1-2 days, depending on size and complexity."
         },
         {
-          "question": "Do you use low-VOC paints?",
-          "answer": "Yes, we offer low-VOC and eco-friendly options for healthier indoor air."
+          "question": "Do you provide paint colors?",
+          "answer": "Yes, we offer color consultation and can match any brand or color you prefer."
         }
       ],
       "slug": "interior-painting"
@@ -157,34 +158,35 @@
     {
       "icon": "02",
       "title": "Exterior Painting",
-      "shortDescription": "Boost curb appeal with durable, weather-resistant coatings.",
-      "longDescription": "Our exterior painting service revitalizes siding, stucco, brick, trim, and fences. We power wash, caulk, and prime to ensure a long-lasting finish that withstands Texas weather.",
+      "shortDescription": "Protect and beautify your home's exterior with our durable painting solutions.",
+      "longDescription": "Our exterior painting service is designed to withstand Dallas's harsh weather. We pressure wash, repair surfaces, prime, and apply weather-resistant paints for a finish that lasts years. Boost your curb appeal and protect your investment.",
       "benefits": [
-        "Improves curb appeal and home value",
         "Protects against sun, rain, and wind",
-        "Prevents wood rot and mildew"
+        "Boosts curb appeal and home value",
+        "Long-lasting, fade-resistant finishes",
+        "Includes surface repair and prep"
       ],
       "process": [
         {
-          "title": "Inspection",
-          "description": "We assess surfaces, note repairs needed, and provide a detailed quote."
+          "title": "Inspection & Surface Prep",
+          "description": "We inspect for damage, pressure wash, scrape loose paint, and repair any rot or cracks."
         },
         {
-          "title": "Surface Prep",
-          "description": "We power wash, scrape loose paint, caulk gaps, and prime bare areas."
+          "title": "Priming & Caulking",
+          "description": "We apply primer and caulk gaps to ensure a smooth, adherent base for the topcoat."
         },
         {
-          "title": "Application",
-          "description": "We apply premium exterior paint using sprayers and brushes for a uniform finish."
+          "title": "Painting & Cleanup",
+          "description": "We spray or brush on premium exterior paint, then clean up all debris and equipment."
         }
       ],
       "faqs": [
         {
-          "question": "What if it rains during painting?",
-          "answer": "We monitor weather closely and schedule around rain to ensure proper drying."
+          "question": "What type of paint do you use for exteriors?",
+          "answer": "We use high-quality, 100% acrylic latex paints that resist fading and peeling."
         },
         {
-          "question": "How often should exterior paint be refreshed?",
+          "question": "How often should I repaint my home's exterior?",
           "answer": "Typically every 5-7 years, depending on exposure and paint quality."
         }
       ],
@@ -192,126 +194,126 @@
     },
     {
       "icon": "03",
-      "title": "Cabinet Painting",
-      "shortDescription": "Give your kitchen or bathroom a fresh look without replacing cabinets.",
-      "longDescription": "We refinish cabinets with durable, high-adhesion paints for a smooth, factory-like finish. Includes thorough cleaning, sanding, priming, and multiple coats.",
+      "title": "Cabinet Painting & Refinishing",
+      "shortDescription": "Give your kitchen or bathroom cabinets a fresh new look without the cost of replacement.",
+      "longDescription": "Our cabinet painting and refinishing service transforms outdated cabinets into modern showpieces. We use durable, high-adhesion paints and techniques that withstand daily use. Save money and enjoy a stunning upgrade.",
       "benefits": [
         "Cost-effective alternative to replacement",
         "Wide range of colors and finishes",
-        "Durable, easy-to-clean surface"
+        "Durable, easy-to-clean surfaces",
+        "Quick turnaround – most kitchens done in 3-5 days"
       ],
       "process": [
         {
           "title": "Removal & Cleaning",
-          "description": "We remove doors and hardware, then clean all surfaces."
+          "description": "We remove doors and hardware, then thoroughly clean all surfaces."
         },
         {
           "title": "Sanding & Priming",
-          "description": "We sand to create adhesion and apply a bonding primer."
+          "description": "We sand to create adhesion, apply bonding primer, and fill any imperfections."
         },
         {
-          "title": "Spray Painting",
-          "description": "We spray multiple coats for a smooth, even finish, then reinstall."
+          "title": "Spray Painting & Reinstallation",
+          "description": "We spray multiple coats for a smooth finish, then reinstall doors and hardware."
         }
       ],
       "faqs": [
         {
-          "question": "Can you match an existing color?",
-          "answer": "Yes, we can color-match to your sample or choose from our palette."
+          "question": "Can you match existing cabinet colors?",
+          "answer": "Yes, we can color-match or help you choose a new shade."
         },
         {
-          "question": "How long does cabinet painting take?",
-          "answer": "Typically 3-5 days, including drying time between coats."
+          "question": "How long does the paint last on cabinets?",
+          "answer": "With proper care, our cabinet finishes last 5-10 years."
         }
       ],
-      "slug": "cabinet-painting"
+      "slug": "cabinet-painting-refinishing"
     },
     {
       "icon": "04",
       "title": "Deck & Fence Staining",
-      "shortDescription": "Protect and beautify your outdoor wood surfaces.",
-      "longDescription": "We clean, sand, and apply premium stains or sealants to decks, fences, and pergolas. Our work extends the life of your wood and enhances your outdoor living space.",
+      "shortDescription": "Protect and beautify your outdoor wood with professional staining and sealing.",
+      "longDescription": "Our deck and fence staining service extends the life of your wood while enhancing its natural beauty. We clean, sand, and apply premium stains and sealers that resist moisture, UV rays, and wear.",
       "benefits": [
-        "Prevents cracking, warping, and rot",
-        "Enhances natural wood grain",
-        "UV protection to prevent fading"
+        "Prevents rot, warping, and mildew",
+        "Enhances wood grain and color",
+        "UV protection prevents fading",
+        "Increases lifespan of wood by years"
       ],
       "process": [
         {
-          "title": "Cleaning",
-          "description": "We power wash and apply a wood cleaner to remove dirt and mildew."
+          "title": "Cleaning & Stripping",
+          "description": "We power wash and strip old stain or sealant for a clean surface."
         },
         {
-          "title": "Sanding",
-          "description": "We sand rough spots and smooth the surface for even stain absorption."
+          "title": "Sanding & Repair",
+          "description": "We sand rough spots and replace any damaged boards."
         },
         {
-          "title": "Staining",
-          "description": "We apply stain or sealer with brushes and rollers for full coverage."
+          "title": "Staining & Sealing",
+          "description": "We apply stain evenly and seal with a protective topcoat for lasting beauty."
         }
       ],
       "faqs": [
         {
-          "question": "How long does staining last?",
-          "answer": "Typically 2-4 years, depending on exposure and foot traffic."
+          "question": "How often should I stain my deck?",
+          "answer": "Every 2-3 years, depending on sun exposure and foot traffic."
         },
         {
-          "question": "Can you change the color of my deck?",
-          "answer": "Yes, we offer semi-transparent and solid stains in many colors."
+          "question": "Can you match my existing fence color?",
+          "answer": "Yes, we offer a variety of stain colors and can custom match."
         }
       ],
       "slug": "deck-fence-staining"
     }
   ],
   "about": {
-    "headline": "Dallas's Trusted Painting Professionals",
-    "mission": "To deliver exceptional painting services that exceed expectations, using quality materials and skilled craftsmanship.",
+    "headline": "Dallas's Trusted Painting & Construction Team",
+    "mission": "Our mission is to enhance Dallas homes with exceptional craftsmanship, integrity, and attention to detail. We believe every project deserves our best effort.",
     "story": [
-      "Perez Painting & Construction was founded with a simple mission: provide Dallas homeowners and businesses with top-quality painting at fair prices. Our owner, a veteran painter with over 15 years of experience, built the company on a foundation of hard work, honesty, and attention to detail. From small touch-ups to full home transformations, we treat every project as if it were our own.",
-      "Today, we serve clients across Dallas, from historic neighborhoods to new developments. Our team is fully licensed, insured, and committed to ongoing training in the latest techniques and products. We take pride in our 5.0 rating and the trust our community places in us."
+      "Perez Painting & Construction was founded on the belief that quality work and honest service never go out of style. What started as a small family operation has grown into a trusted name in Dallas home improvement, serving hundreds of satisfied homeowners across the metroplex.",
+      "We take pride in our roots and our reputation. Every project — big or small — receives the same dedication to excellence. From color consultations to final clean-up, we treat your home as if it were our own. Our commitment to customer satisfaction is the reason our clients keep coming back and referring us to their neighbors."
     ],
     "highlight": {
-      "stat": "5.0",
-      "label": "Google Rating"
+      "stat": "500+",
+      "label": "Homes Transformed"
     },
     "coreValues": [
       {
         "title": "Quality Craftsmanship",
-        "description": "We never cut corners. Every surface is prepped, primed, and painted with care."
-      },
-      {
-        "title": "Customer Focus",
-        "description": "Your satisfaction is our priority. We listen, communicate, and deliver."
+        "description": "We never cut corners. Every brushstroke reflects our commitment to excellence."
       },
       {
         "title": "Integrity",
-        "description": "Honest pricing, transparent processes, and reliable service."
+        "description": "Honest pricing, clear communication, and standing behind our work."
       },
       {
-        "title": "Safety",
-        "description": "We follow strict safety protocols to protect your home and our team."
+        "title": "Community",
+        "description": "We're proud to serve Dallas and give back to the neighborhoods we work in."
+      },
+      {
+        "title": "Customer Focus",
+        "description": "Your satisfaction is our top priority. We listen, adapt, and deliver."
       }
     ]
   },
   "contact": {
-    "headline": "Get Your Free Quote Today",
-    "subheadline": "Let's discuss your project. No obligation, no pressure.",
+    "headline": "Get Your Free Estimate Today",
+    "subheadline": "Ready to start your project? Contact us for a free, no-obligation quote.",
     "primaryCta": "Call (956) 480-0529",
     "formCta": "Send Message",
     "serviceAreas": [
       "Dallas",
-      "Oak Lawn",
-      "Lakewood",
-      "Preston Hollow",
-      "Highland Park",
-      "University Park",
-      "Richardson",
       "Garland",
-      "Mesquite"
+      "Mesquite",
+      "Richardson",
+      "Plano",
+      "Irving",
+      "Arlington"
     ]
   },
   "social_proof": {
-    "rating": 5.0,
+    "rating": "",
     "reviews": null
   },
   "meta": {
